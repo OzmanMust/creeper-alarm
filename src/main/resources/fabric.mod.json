@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "creeperalarm",
+  "version": "${version}",
+  "name": "CreeperAlarm",
+  "description": "Spawns a hostile creeper on each online player every 30 seconds.",
+  "authors": ["Kobeno"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.kobeno.creeperalarm.CreeperAlarm"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.166.0"
+  }
+}
