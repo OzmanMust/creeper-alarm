@@ -16,7 +16,7 @@ import java.util.UUID;
 
 public final class CreeperAlarm implements ModInitializer {
 
-    private static final int INTERVAL_TICKS = 20 * 30;
+    private static final int INTERVAL_TICKS = 20 * 5;
 
     private static final Map<UUID, Integer> PLAYER_TIMERS =
             new HashMap<>();
